@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Portfolio</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; }
+        nav { background-color: #333; padding: 10px; }
+        nav a { color: white; margin: 0 15px; text-decoration: none; }
+        section { padding: 50px; }
+        footer { background-color: #333; color: white; text-align: center; padding: 20px; }
+        form input, form textarea { display: block; margin: 10px 0; padding: 8px; width: 100%; max-width: 400px; }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <a href="#accueil">Accueil</a>
+        <a href="#apropos">À propos</a>
+        <a href="#travail">Travail</a>
+        <a href="#cv">CV</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- Section Accueil -->
+    <section id="accueil">
+        <h1>Bienvenue sur mon portfolio</h1>
+        <p>Découvrez mon travail et mes compétences.</p>
+        <!-- Exemple de vidéo locale -->
+        <video width="320" height="240" controls>
+            <source src="videos/mon_video.mp4" type="video/mp4">
+            Votre navigateur ne supporte pas la vidéo.
+        </video>
+    </section>
+
+    <!-- Section À propos -->
+    <section id="apropos">
+        <h2>À propos de moi</h2>
+        <p>Je suis un développeur passionné par le web et la création de projets innovants.</p>
+        <audio controls>
+            <source src="audio/presentation.mp3" type="audio/mpeg">
+            Votre navigateur ne supporte pas l'audio.
+        </audio>
+    </section>
+
+    <!-- Section Travail -->
+    <section id="travail">
+        <h2>Mes projets</h2>
+        <ul>
+            <li><a href="projets/projet1.html">Projet 1</a></li>
+            <li><a href="projets/projet2.html">Projet 2</a></li>
+            <li><a href="projets/projet3.html">Projet 3</a></li>
+        </ul>
+    </section>
+
+    <!-- Section CV -->
+    <section id="cv">
+        <h2>Mon CV</h2>
+        <p>Téléchargez mon CV ici : <a href="cv/mon_cv.pdf" download>Télécharger CV</a></p>
+    </section>
+
+    <!-- Section Contact avec formulaire -->
+    <section id="contact">
+        <h2>Contactez-moi</h2>
+        <form action="submit_form.php" method="post">
+            <label for="nom">Nom :</label>
+            <input type="text" id="nom" name="nom" required>
+
+            <label for="email">Email :</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="message">Message :</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+
+            <input type="submit" value="Envoyer">
+        </form>
+    </section>
+
+    <!-- Pied de page -->
+    <footer>
+        <p>&copy; 2025 Mon Portfolio. Tous droits réservés.</p>
+    </footer>
+
+</body>
+</html>
